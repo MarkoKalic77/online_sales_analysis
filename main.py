@@ -13,5 +13,4 @@ pro_menager1.dodavanje(krevet)
 pro_menager1.popis()
 pro_menager1.ukupna_vrednost()
 
-pro_menager1.uklanjanje_proizvoda(sto)
-pro_menager1.popis()
+
