@@ -1,0 +1,6 @@
+#ignorisanje config.json fajla
+config.json
+#ignorisanje fajla sa slikama
+snimci ekrana.txt
+#ignorisanje pycache
+*.pyc
